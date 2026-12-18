@@ -29,7 +29,7 @@ GPU があると速い（元環境では CUDA 版で常駐）。`--backend` は 
 | もの | 役割 |
 |---|---|
 | Irodori-TTS を再生できる推論環境 | 返事の音声合成。元環境では irodori-cpu（speech.cpp 系）＋ PDD 蒸留モデルを使い、PC の GPU／CPU で合成 |
-| あなたの Muse の声 | 参照音声（固定声）。作り方は Irodori-TTS 側のドキュメントに従う |
+| あなたの Muse の規定音声 | その環境の Muse が普段使う声。参照音声は各自で用意する（キットに音声データは含まれない）。作り方は Irodori-TTS 側のドキュメントに従う |
 | スピーカー係 | Muse 側の仕組み。返事テキストを合成し、**合成した WAV を `last_say.wav` として決まった場所に置いて、その直後に再生する**係（置くタイミングが契約の一部。詳しくは `docs/DESIGN.md`） |
 
 Irodori-TTS は DeNA／Aratako 氏の公開です。PDD 蒸留モデルと speech.cpp の対応については、公開されているリリース情報を参照してください。
